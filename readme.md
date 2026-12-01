@@ -16,8 +16,8 @@
 ### Deskriptif:
 1. Mulai
 2. Masukkan suatu bilangan
-3. Jika bilangan itu habis dibagi 2 ,maka bilangan itu bilangan genap, lalu tampilkan bilangan genap
-4. Jika tidak, maka bilangan itu bilangan ganjil, dan tampilkan ganjil
+3. Jika bilangan itu habis dibagi 2 ,maka tampilkan genap
+4. Jika tidak, maka tampilkan ganjil
 5. Selesai
 
 ### Flowchart:
