@@ -38,7 +38,7 @@
     keluaran0 --> selesai
 ```
 
-### Pseudocode
+### Pseudocode:
 
 ```
 DECLARE bilangan : INTEGER
@@ -90,4 +90,23 @@ ENDIF
     proses3 --> tam-luas
     tam-luas --> proses4 --> tam-keliling --> selesai
 
+```
+
+### Pseudocode:
+
+```
+DECLARE r : REAL
+INPUT r
+
+IF r MOD 7 = 0 THEN
+  pi <- 22/7
+ELSE
+  pi <- 3.14
+ENDIF
+
+luas <- pi * r * r
+OUTPUT luas
+
+keliling <- 2 * pi * r
+OUTPUT keliling
 ```
