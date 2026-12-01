@@ -14,6 +14,7 @@
 ## Menentukan Bilangan Ganjil atau Genap
 
 ### Deskriptif:
+
 1. Mulai
 2. Masukkan suatu bilangan
 3. Jika bilangan itu habis dibagi 2 ,maka tampilkan genap
@@ -55,17 +56,17 @@ ENDIF
 
 ## Menghitung Luas dan Keliling Lingkaran
 
-
 ## Deskriptif:
+
 1. Mulai
 2. Masukkan nilai jari-jari
 3. Jika sisa bagi jari-jari dibagi 7 sama dengan 0, maka pi sama dengan 22/7
 4. Jika tidak maka pi sama dengan 3.14
-3. Tentukan luas lingkaran pi dikalikan dengan jari-jari, lalu dikalikan dengan jari-jari lagi
-4. Tampilkan Luas
-5. Untuk menentukan nilai keliling, kita kalikan 2 dengan pi, lalu kalikan dengan jari-jari
-6. Tampilkan Keliling
-7. Selesai
+5. Tentukan luas lingkaran pi dikalikan dengan jari-jari, lalu dikalikan dengan jari-jari lagi
+6. Tampilkan Luas
+7. Untuk menentukan nilai keliling, kita kalikan 2 dengan pi, lalu kalikan dengan jari-jari
+8. Tampilkan Keliling
+9. Selesai
 
 ## Flowchart:
 
@@ -95,18 +96,19 @@ ENDIF
 ### Pseudocode:
 
 ```
-DECLARE r : REAL
-INPUT r
+DECLARE re : INTEGER
+DECLARE pi : REAL
+INPUT re
 
-IF r MOD 7 = 0 THEN
+IF re MOD 7 = 0 THEN
   pi <- 22/7
 ELSE
   pi <- 3.14
 ENDIF
 
-luas <- pi * r * r
+luas <- pi * re * re
 OUTPUT luas
 
-keliling <- 2 * pi * r
+keliling <- 2 * pi * re
 OUTPUT keliling
 ```
