@@ -1,8 +1,18 @@
-# Cara memindahkan air di dalam gelas A dan gelas B secara bertukar
+# Algoritma
 
-* Mulai
-1. Siapkan gelas kosong sebut saja gelas C
-2. Lalu tuangkan air dari gelas A ke gelas C
-3. Tuangkan air gelas B ke gelas A
-4. Terakhir tuangkan air gelas C ke gelas B
-* Selesai
+## Algoritma Memindahkan Air Antara Dua Gelas
+
+1. Mulai
+2. Siapkan gelas kosong sebut saja gelas C
+3. Lalu tuangkan air dari gelas A ke gelas C
+4. Tuangkan air gelas B ke gelas A
+5. Terakhir tuangkan air gelas C ke gelas B
+6. Selesai
+
+## Algoritma Menentukan Bilangan Ganjil atau Genap
+
+1. Mulai
+2. Perhatikan suatu bilangan
+3. Jika bilangan itu habis dibagi 2 ,maka itu bilangan genap
+4. Jika bilangan dibagi 2 menyisakan 1, maka bilangan itu bilangan ganjil
+5. Selesai
