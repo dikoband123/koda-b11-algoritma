@@ -24,9 +24,9 @@
 ##  Algoritma Menghitung Luas dan Keliling Lingkaran
 
 1. Mulai
-2. Masukkan nilai r
-3. Luas = (22/7) x r x r
-4. Tampilkan Luas 
-5. Keliling = 2 x (22/7) x r
+2. Masukkan nilai jari-jari
+3. Untuk menentukan luas gunakan konstanta phi yang nilainya 22 dibagi 7 dan kalikan dengan jari-jari yang sudah di kuadratkan
+4. Tampilkan Luas
+5. Untuk menentukan nilai keliling kita kalikan 2 dengan konstanta phi yang nilainya 22 dibagi 7 dan kalikan dengan jari-jari
 6. Tampilkan Keliling
 7. Selesai
