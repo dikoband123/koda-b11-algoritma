@@ -1,6 +1,6 @@
 # Algoritma
 
-## Algoritma Memindahkan Air Antara Dua Gelas
+## Memindahkan Air Antara Dua Gelas
 
 1. Mulai
 2. Siapkan gelas kosong sebut saja gelas C
@@ -11,22 +11,42 @@
 
 ---
 
-## Algoritma Menentukan Bilangan Ganjil atau Genap
+## Menentukan Bilangan Ganjil atau Genap
 
+### Deskriptif:
 1. Mulai
 2. Perhatikan suatu bilangan
 3. Jika bilangan itu habis dibagi 2 ,maka itu bilangan genap
 4. Jika bilangan dibagi 2 menyisakan 1, maka bilangan itu bilangan ganjil
 5. Selesai
 
+### Flowchart:
+
+```mermaid
+  flowchart TD
+    mulai@{ shape: circ, label: "Mulai" }
+    masukkan[/bilangan/]
+    condition@{ shape: diamond, label: "bilangan % 2 == 0" }
+    keluaran1[/genap/]
+    keluaran0[/ganjil/]
+    selesai@{ shape: dbl-circ, label: "selesai" }
+
+    mulai --> masukkan --> condition
+    condition --> |benar| keluaran1
+    condition --> |salah| keluaran0
+    keluaran1 --> selesai
+    keluaran0 --> selesai
+```
+
 ---
 
-##  Algoritma Menghitung Luas dan Keliling Lingkaran
+## Menghitung Luas dan Keliling Lingkaran
 
 1. Mulai
 2. Masukkan nilai jari-jari
-3. Untuk menentukan luas gunakan konstanta phi yang nilainya 22 dibagi 7 dan kalikan dengan jari-jari yang sudah di kuadratkan
+3. Untuk menentukan luas lingkaran gunakan konstanta phi yang nilainya 22 dibagi 7 dan kalikan dengan jari-jari yang sudah di kuadratkan
 4. Tampilkan Luas
 5. Untuk menentukan nilai keliling kita kalikan 2 dengan konstanta phi yang nilainya 22 dibagi 7 dan kalikan dengan jari-jari
 6. Tampilkan Keliling
 7. Selesai
+
