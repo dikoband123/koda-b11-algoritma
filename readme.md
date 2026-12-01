@@ -42,11 +42,39 @@
 
 ## Menghitung Luas dan Keliling Lingkaran
 
+
+## Deskriptif:
 1. Mulai
 2. Masukkan nilai jari-jari
-3. Untuk menentukan luas lingkaran gunakan konstanta phi yang nilainya 22 dibagi 7 dan kalikan dengan jari-jari yang sudah di kuadratkan
+3. Jika sisa bagi jari-jari dibagi 7 sama dengan 0, maka pi sama dengan 22/7
+4. Jika tidak maka pi sama dengan 3.14
+3. Tentukan luas lingkaran pi dikalikan dengan jari-jari, lalu dikalikan dengan jari-jari lagi
 4. Tampilkan Luas
-5. Untuk menentukan nilai keliling kita kalikan 2 dengan konstanta phi yang nilainya 22 dibagi 7 dan kalikan dengan jari-jari
+5. Untuk menentukan nilai keliling, kita kalikan 2 dengan pi, lalu kalikan dengan jari-jari
 6. Tampilkan Keliling
 7. Selesai
 
+## Flowchart:
+
+```mermaid
+  flowchart TD
+    mulai@{ shape: circ, label: "Mulai" }
+    masukkan[/r/]
+    condition@{ shape: diamond, label: "r % 7 == 0" }
+    proses1[pi = 22/7]
+    proses2[pi = 3]
+    proses3[luas = pi * r * r]
+    tam-luas[/luas/]
+    proses4[keliling = 2 * pi * r]
+    tam-keliling[/keliling/]
+    selesai@{ shape: dbl-circ, label: "selesai" }
+
+    mulai --> masukkan --> condition
+    condition --> | iya | proses1
+    condition --> | tidak | proses2
+    proses1 --> proses3
+    proses2 --> proses3
+    proses3 --> tam-luas
+    tam-luas --> proses4 --> tam-keliling --> selesai
+
+```
