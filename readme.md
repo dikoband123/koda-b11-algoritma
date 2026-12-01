@@ -38,6 +38,19 @@
     keluaran0 --> selesai
 ```
 
+### Pseudocode
+
+```
+DECLARE bilangan : INTEGER
+INPUT bilangan
+
+IF bilangan MOD 2 = 0 THEN
+  OUTPUT "Genap"
+ELSE
+  OUTPUT "Ganjil"
+ENDIF
+```
+
 ---
 
 ## Menghitung Luas dan Keliling Lingkaran
