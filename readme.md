@@ -96,19 +96,19 @@ ENDIF
 ### Pseudocode:
 
 ```
-DECLARE re : INTEGER
+DECLARE r : INTEGER
 DECLARE pi : REAL
-INPUT re
+INPUT r
 
-IF re MOD 7 = 0 THEN
+IF r MOD 7 = 0 THEN
   pi <- 22/7
 ELSE
   pi <- 3.14
 ENDIF
 
-luas <- pi * re * re
+luas <- pi * r * r
 OUTPUT luas
 
-keliling <- 2 * pi * re
+keliling <- 2 * pi * r
 OUTPUT keliling
 ```
