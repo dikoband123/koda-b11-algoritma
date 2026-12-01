@@ -15,9 +15,9 @@
 
 ### Deskriptif:
 1. Mulai
-2. Perhatikan suatu bilangan
-3. Jika bilangan itu habis dibagi 2 ,maka itu bilangan genap
-4. Jika bilangan dibagi 2 menyisakan 1, maka bilangan itu bilangan ganjil
+2. Masukkan suatu bilangan
+3. Jika bilangan itu habis dibagi 2 ,maka bilangan itu bilangan genap, lalu tampilkan bilangan genap
+4. Jika tidak, maka bilangan itu bilangan ganjil, dan tampilkan ganjil
 5. Selesai
 
 ### Flowchart:
