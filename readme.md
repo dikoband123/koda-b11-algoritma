@@ -32,8 +32,8 @@
     selesai@{ shape: dbl-circ, label: "selesai" }
 
     mulai --> masukkan --> condition
-    condition --> |benar| keluaran1
-    condition --> |salah| keluaran0
+    condition --> | iya | keluaran1
+    condition --> | tidak | keluaran0
     keluaran1 --> selesai
     keluaran0 --> selesai
 ```
