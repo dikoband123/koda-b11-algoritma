@@ -62,7 +62,7 @@
     masukkan[/r/]
     condition@{ shape: diamond, label: "r % 7 == 0" }
     proses1[pi = 22/7]
-    proses2[pi = 3]
+    proses2[pi = 3.14]
     proses3[luas = pi * r * r]
     tam-luas[/luas/]
     proses4[keliling = 2 * pi * r]
